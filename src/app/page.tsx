@@ -15,6 +15,7 @@ const skills = [
 ];
 
 const projects = [
+  { name: "bloodgrad", lang: "Blood", detail: "Micrograd-inspired scalar autodiff engine and neural network library", url: "https://github.com/KhizarImran/bloodgrad" },
   { name: "backtestingfx", lang: "Rust", detail: "Backtesting FX strategies on OHLCV data", url: "https://github.com/KhizarImran/backtestingfx" },
 ];
 
